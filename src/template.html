@@ -30,13 +30,14 @@ dialog h2{font:24px "Songti SC",serif;margin:0 0 16px}dialog label{display:block
 dialog input:not([type=checkbox]),textarea{display:block;box-sizing:border-box;width:100%;padding:10px;background:#070c1d;color:#fff6ea;border:1px solid #ffffff30;border-radius:8px;margin-top:5px;font:15px system-ui;resize:none}
 dialog button{border:1px solid #ffffff40;border-radius:30px;background:transparent;color:inherit;padding:9px 16px;cursor:pointer}
 dialog small{display:block;color:#c4c4d6;line-height:1.6;margin:12px 0}#closeLetter{float:right;border:none;font-size:20px;padding:0 4px}
+.wishbar{display:flex;align-items:center;gap:6px}.wishbar label{margin:0 auto 0 0}.wishbar button{font-size:12px;padding:6px 9px}.wishbar #randomWish{color:#ffdbab;background:#ffbe7a14;border-color:#ffcb8c66}
 [hidden]{display:none!important}
 </style>
 <script type="application/json" id="dedication">{"to":"小鹿","from":"阿星","body":"愿每一片落在你肩头的雪，\n都替我说一句，圣诞快乐。"}</script>
 <dialog id="editor"><form id="compose">
 <button id="closeLetter" type="button" aria-label="关闭">×</button><h2>写一封星夜来信</h2>
 <label>送给 · To<input id="recipient" maxlength="12" required placeholder="收件人的名字"></label>
-<label>祝福语<textarea id="words" rows="4" maxlength="80" required placeholder="写下想对 Ta 说的话，最多 80 字"></textarea></label>
+<div class="wishbar"><label for="words">祝福语</label><button id="undoWish" type="button" hidden>恢复原文</button><button type="button" id="randomWish">✧ 随机祝福语</button></div><textarea id="words" rows="4" maxlength="80" required placeholder="写下想对 Ta 说的话，最多 80 字"></textarea>
 <label>来自 · From<input id="author" maxlength="12" required placeholder="你的署名"></label>
 <small>预览后可再次打开这里修改。下载后，把 HTML 文件发给对方，对方也能写一份新的祝福。</small>
 <button type="submit" id="preview">预览手写效果</button> <button id="export" type="submit">下载专属贺卡</button>
